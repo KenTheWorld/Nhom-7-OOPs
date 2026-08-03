@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LaborInfo>
+    <laborInfo>
+        <id>1</id>
+        <age>24</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Khác</status>
+        <IDSpecialPerson>026206123461</IDSpecialPerson>
+        <note>Diện quản lý đặc biệt: Xâm phạm ANQG</note>
+    </laborInfo>
+    <laborInfo>
+        <id>2</id>
+        <age>25</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Lao động tự do</status>
+        <IDSpecialPerson>026206223311</IDSpecialPerson>
+        <note>Diện quản lý đặc biệt: Thường xuyên đánh bạc</note>
+    </laborInfo>
+    <laborInfo>
+        <id>3</id>
+        <age>24</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Khác</status>
+        <IDSpecialPerson>026206412346</IDSpecialPerson>
+        <note>Diện quản lý đặc biệt: Hay tụ tập khiếu kiện</note>
+    </laborInfo>
+    <laborInfo>
+        <id>4</id>
+        <age>23</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Khác</status>
+        <IDSpecialPerson>026206778912</IDSpecialPerson>
+        <note>Diện quản lý đặc biệt: Xâm phạm ANQG</note>
+    </laborInfo>
+    <laborInfo>
+        <id>5</id>
+        <age>23</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Thất nghiệp</status>
+        <IDSpecialPerson>026206000678</IDSpecialPerson>
+        <note>Diện quản lý đặc biệt: Nghiện hút</note>
+    </laborInfo>
+    <laborInfo>
+        <id>6</id>
+        <age>23</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Khác</status>
+        <IDSpecialPerson>026206876631</IDSpecialPerson>
+        <note>Diện quản lý đặc biệt: Nhân thân đặc biệt</note>
+    </laborInfo>
+</LaborInfo>

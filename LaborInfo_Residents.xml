@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LaborInfo>
+    <laborInfo>
+        <id>1</id>
+        <age>61</age>
+        <laborAgeGroup>Quá độ tuổi lao động</laborAgeGroup>
+        <status>Nghỉ hưu</status>
+        <IDFamily>01253854</IDFamily>
+        <zone>Khu A, Tổ 1</zone>
+        <note>Chủ hộ</note>
+    </laborInfo>
+    <laborInfo>
+        <id>2</id>
+        <age>58</age>
+        <laborAgeGroup>Quá độ tuổi lao động</laborAgeGroup>
+        <status>Nghỉ hưu</status>
+        <IDFamily>01253854</IDFamily>
+        <zone>Khu A, Tổ 2</zone>
+        <note>Vợ chủ hộ</note>
+    </laborInfo>
+    <laborInfo>
+        <id>3</id>
+        <age>38</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Có việc làm ổn định</status>
+        <IDFamily>01396548</IDFamily>
+        <zone>Khu A, Tổ 3</zone>
+        <note>Chủ hộ</note>
+    </laborInfo>
+    <laborInfo>
+        <id>4</id>
+        <age>34</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Có việc làm ổn định</status>
+        <IDFamily>01396548</IDFamily>
+        <zone>Khu B, Tổ 1</zone>
+        <note>Vợ chủ hộ</note>
+    </laborInfo>
+    <laborInfo>
+        <id>5</id>
+        <age>36</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Lao động tự do</status>
+        <IDFamily>01253854</IDFamily>
+        <zone>Khu B, Tổ 2</zone>
+        <note>Con</note>
+    </laborInfo>
+    <laborInfo>
+        <id>6</id>
+        <age>24</age>
+        <laborAgeGroup>Trong độ tuổi lao động</laborAgeGroup>
+        <status>Đang học Đại học/Cao đẳng</status>
+        <IDFamily>01253854</IDFamily>
+        <zone>Khu C, Tổ 1</zone>
+        <note>Con</note>
+    </laborInfo>
+    <laborInfo>
+        <id>7</id>
+        <age>10</age>
+        <laborAgeGroup>Dưới độ tuổi lao động</laborAgeGroup>
+        <status>Khác</status>
+        <IDFamily>01396548</IDFamily>
+        <zone>Khu C, Tổ 2</zone>
+        <note>Con - học sinh</note>
+    </laborInfo>
+    <laborInfo>
+        <id>8</id>
+        <age>6</age>
+        <laborAgeGroup>Dưới độ tuổi lao động</laborAgeGroup>
+        <status>Khác</status>
+        <IDFamily>01253854</IDFamily>
+        <zone>Khu C, Tổ 3</zone>
+        <note>Người thân khác - trẻ em</note>
+    </laborInfo>
+    <laborInfo>
+        <id>9</id>
+        <age>15</age>
+        <laborAgeGroup>Dưới độ tuổi lao động</laborAgeGroup>
+        <status>Khác</status>
+        <IDFamily>12346787</IDFamily>
+        <zone>Khu D, Tổ 1</zone>
+        <note>Trẻ em</note>
+    </laborInfo>
+</LaborInfo>
