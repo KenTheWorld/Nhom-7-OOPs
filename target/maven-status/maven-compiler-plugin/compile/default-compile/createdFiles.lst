@@ -46,6 +46,7 @@ com\mycompany\quanlydoituongdacbiet\view\ResidentView$3.class
 com\mycompany\quanlydoituongdacbiet\controller\LaborInfoResidentController$DeleteLaborInfoResidentListener.class
 com\mycompany\quanlydoituongdacbiet\view\ManagerView$16.class
 com\mycompany\quanlydoituongdacbiet\view\ResidentView$19.class
+com\mycompany\quanlydoituongdacbiet\view\LaborInfoResidentView$MyRenderer2.class
 com\mycompany\quanlydoituongdacbiet\view\MainView$2.class
 com\mycompany\quanlydoituongdacbiet\controller\MainController$ChooseSpecialPersonListener.class
 com\mycompany\quanlydoituongdacbiet\view\LaborInfoResidentView$1.class
@@ -81,6 +82,7 @@ com\mycompany\quanlydoituongdacbiet\view\ResidentView$20.class
 com\mycompany\quanlydoituongdacbiet\action\ManagerLaborInfoSpecialPerson$2.class
 com\raven\chart\LabelColor.class
 com\mycompany\quanlydoituongdacbiet\controller\SpecialPersonController$SortSpecialPersonIDListener.class
+com\mycompany\quanlydoituongdacbiet\view\LaborInfoResidentView$MyRenderer.class
 com\mycompany\quanlydoituongdacbiet\entity\LaborInfoSpecialPerson.class
 com\mycompany\quanlydoituongdacbiet\view\ResidentView$17.class
 com\raven\main\Main$2.class
